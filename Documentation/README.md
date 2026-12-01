@@ -3,7 +3,8 @@ Exercise 1: Creating a new employee account in Active Directory<br>
 Exercise 2: Resetting an employee's password<br>
 Exercise 3: Unlocking a locked employee account<br>
 Exercise 4: Creating security groups<br>
-Exercise 5: Creating Organisational Units (OU)
+Exercise 5: Creating Organisational Units (OU)<br>
+Exercise 6: Disabling and Re-enabling an employee account<br>
 
 Tools Used:
 - Windows Server 2025
@@ -115,8 +116,30 @@ Adding IT security group (Exercise 4) into Groups
 <img width="318" height="322" alt="image" src="https://github.com/user-attachments/assets/7786b8e4-538d-403e-b8ca-0eb4eb209df7" />
 
 
+## Exercise 6: Disabling and Re-enabling an Employee Account
 
+Scenario: Sarah Jones leaves Northstar. The Helpdesk temporarily disables her account without deleting it so she can no longer access the company systems. If Sarah comes back, her account can be re-enabled.
 
+Procedure:
+Disable Sarah's Account
+1. Open Server Manager -> Tools -> Active Directory Users and Computers
+2. Expand northstar.local
+3. Open Northstar OU -> Employees
+4. Find Sarah Jones
+5. Right click -> Disable Account
+
+Verify the account is disabled
+1. Find Sarah's account
+2. Look for a small downwards arrow on her user icon.
+
+Re-enable the account
+1.Find Sarah Jones
+2. Right click -> Enable Account
+
+<img width="597" height="266" alt="image" src="https://github.com/user-attachments/assets/e62ea39a-89e3-4b98-b89f-76f13d04ef02" />
+<img width="327" height="192" alt="image" src="https://github.com/user-attachments/assets/e2df150c-0634-453f-a93f-8b40205d3595" />
+<img width="98" height="52" alt="image" src="https://github.com/user-attachments/assets/91d30c47-8a77-4822-9e8f-37d9e6e1ff01" />
+<img width="352" height="130" alt="image" src="https://github.com/user-attachments/assets/7a0994fd-47fc-4af5-b368-15932e3b77c0" />
 
 
 
