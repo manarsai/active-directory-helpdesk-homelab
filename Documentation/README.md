@@ -2,7 +2,8 @@
 Exercise 1: Creating a new employee account in Active Directory<br>
 Exercise 2: Resetting an employee's password<br>
 Exercise 3: Unlocking a locked employee account<br>
-Exercise 4: Creating security groups
+Exercise 4: Creating security groups<br>
+Exercise 5: Creating Organisational Units (OU)
 
 Tools Used:
 - Windows Server 2025
@@ -77,6 +78,44 @@ Adding Sarah Jones to the group:
 <img width="437" height="375" alt="image" src="https://github.com/user-attachments/assets/019c6ba3-a065-4494-8237-615b7bdc87f8" />
 
 <img width="401" height="453" alt="image" src="https://github.com/user-attachments/assets/23e53996-aa5c-493e-840c-ed0d47609801" />
+
+## Exercise 5: Creating Organisational Units (OUs) in Active Directory
+
+An OU is like a folder insdie Active Directory. It helps an organisation organise its employees, computers and groups. 
+
+Scenario: Northstar Solutions needs a more organised Active Directory structure to manage employee accounts, computers and security groups.
+
+Procedure:
+Creating the OU
+1. Open Server Manager
+2. Select Tools and open Active Directory Users and Computers
+3. Expand northstar.local
+4. Select New -> Organizational Unit
+5. Create three more OUs inside this OU: Employees, Computers and Groups
+
+Adding Sarah into Employees
+1. Find Sarah Jones in the Users folder
+2. Select Sarah Jones -> Move
+3. Find the Northstar OU and select Employees OU
+
+Adding IT security group (Exercise 4) into Groups
+1. Find IT security Group in Users folder
+2. Select IT Security group -> Move
+3. Find the Northstar OU and select Groups OU
+
+
+<img width="816" height="531" alt="image" src="https://github.com/user-attachments/assets/8dcd0715-e460-4e3b-93b4-e2bcc01abe81" />
+
+<img width="440" height="230" alt="image" src="https://github.com/user-attachments/assets/7fd38e0a-250a-4e36-a9ac-efaba957ccb0" />
+
+<img width="190" height="120" alt="image" src="https://github.com/user-attachments/assets/9d2ad047-66a5-4af3-a40d-b12be3975407" />
+
+<img width="375" height="356" alt="image" src="https://github.com/user-attachments/assets/931066ff-3c6b-4b92-a1c7-7824cd1132d9" />
+
+<img width="318" height="322" alt="image" src="https://github.com/user-attachments/assets/7786b8e4-538d-403e-b8ca-0eb4eb209df7" />
+
+
+
 
 
 
