@@ -141,9 +141,6 @@ Re-enable the account
 <img width="98" height="52" alt="image" src="https://github.com/user-attachments/assets/91d30c47-8a77-4822-9e8f-37d9e6e1ff01" />
 <img width="352" height="130" alt="image" src="https://github.com/user-attachments/assets/7a0994fd-47fc-4af5-b368-15932e3b77c0" />
 
-## Exercise 7: Create a Windows 11 Pro Client VM (CLIENT01)
-
-In an actual company, employees use their own computers to sign in to the company system. I'm going to simulate this by creating a separate virtual machine called CLIENT01. This will act as Sarah's work computer. 
 
 
 
